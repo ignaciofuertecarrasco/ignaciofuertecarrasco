@@ -8,7 +8,7 @@ CFD engineer (aero-thermal, turbomachinery) based in Madrid. I'm interested in s
 people can reuse: CFD, FEA, CAD and CAM driven from Python, data sets that machine-learning models can be trained
 on, and solvers packaged as containers.
 
-**One turbine vane, the whole CAX chain**: nine small open-source projects around one public benchmark, the
+**One turbine vane, the whole CAX chain**: ten small open-source projects around one public benchmark, the
 VKI LS-89 turbine vane. Each one is small, answers one question and runs on a laptop CPU.
 → **[Overview page](https://ignaciofuertecarrasco.github.io/cax-portfolio/)** · **[Live surrogate demo](https://ignaciofuertecarrasco.github.io/cax-portfolio/demo/)**
 
@@ -31,7 +31,7 @@ VKI LS-89 turbine vane. Each one is small, answers one question and runs on a la
 </tr>
 <tr>
 <td width="50%"><a href="https://github.com/ignaciofuertecarrasco/vane-incidence"><img src="assets/vane-incidence.png" alt="vane-incidence" width="100%"></a></td>
-<td width="50%"></td>
+<td width="50%"><a href="https://github.com/ignaciofuertecarrasco/turboai-neural-operator"><img src="assets/turboai-neural-operator.png" alt="turboai-neural-operator" width="100%"></a></td>
 </tr>
 </table>
 
